@@ -9,6 +9,7 @@ folders = [
     "app/core",
     "app/rag",
     "app/services",
+    "docs",
     "data",
     "templates",
     "static",
